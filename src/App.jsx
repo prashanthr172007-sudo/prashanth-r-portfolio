@@ -41,14 +41,14 @@ const skillGroups = [
 const projects = [
   {
     number: '01',
-    name: 'SportsHub',
-    category: 'Sports club management',
+    name: 'AI Concept Explainer',
+    category: 'AI learning tool',
     description:
-      'A web-based platform for organizing club members, training schedules, events, and announcements in one place.',
-    stack: ['React.js', 'Node.js', 'Supabase'],
+      'An AI-powered learning tool that explains complex concepts clearly with accessible examples and simple breakdowns.',
+    stack: ['AI', 'Web application'],
     githubUrl: '',
-    demoUrl: '',
-    mark: 'SH',
+    demoUrl: 'https://ai-concept-explainer.ai.studio',
+    mark: 'AI',
     tone: 'mint',
   },
   {
