@@ -46,7 +46,7 @@ const projects = [
     description:
       'An AI-powered learning tool that explains complex concepts clearly with accessible examples and simple breakdowns.',
     stack: ['AI', 'Web application'],
-    githubUrl: '',
+    githubUrl: 'https://github.com/prashanthr172007-sudo/AI-Concept-Explainer',
     demoUrl: 'https://ai-concept-explainer-pi.vercel.app?_vercel_share=AZPWH8DoeePQIsoj9pIB9bdZgolSEZFc',
     mark: 'AI',
     tone: 'mint',
